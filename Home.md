@@ -1,7 +1,8 @@
 # Welcome to the Void Totem Wiki!
-A totem that prevents you from dying in the void.
+Here you will find some useful information about the Void Totem Mod.
 
 ## Features
+A totem that prevents you from dying in the void.
 
 ### Obtaining
 You can either find the Void Totem in end city chests (with a chance of 33%) or craft it with one totem of undying, two eyes of ender, two chorus fruits and 2 lapis lazuli.

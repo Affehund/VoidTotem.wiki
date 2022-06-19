@@ -5,6 +5,7 @@ A totem that prevents you from dying in the void.
 
 ### Obtaining
 You can either find the Void Totem in end city chests (with a chance of 33%) or craft it with one totem of undying, two eyes of ender, two chorus fruits and 2 lapis lazuli.
+
 ![Void Totem Recipe](https://media.forgecdn.net/attachments/470/437/new-void-totem-recipe.PNG)
 
 ## Config Options
@@ -41,3 +42,7 @@ For that you just have to add the item to the additional_totems item tag. An exa
 
 ## Video
 ![Void Totem Video](https://i.imgur.com/4yTPojy.gif)
+
+## Download
+- [Forge](https://www.curseforge.com/minecraft/mc-mods/voidtotem/)
+- [Fabric](https://www.curseforge.com/minecraft/mc-mods/voidtotem-fabric/)

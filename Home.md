@@ -36,7 +36,7 @@ use_totem_from_inventory = false
 
 ## Compat
 ### Curios & Trinkets API
-This mod is compatible with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) (for Forge Users) and [Trinkets].(https://www.curseforge.com/minecraft/mc-mods/trinkets)(for Fabric Users).
+This mod is compatible with [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) (for Forge Users) and [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets) (for Fabric Users).
 When installed you can also put the Void Totem in the charm slot. Additionally the totem will then be also displayed on your chest. 
 
 ### Additional Totems
